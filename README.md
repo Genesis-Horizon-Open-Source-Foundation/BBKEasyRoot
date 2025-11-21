@@ -1,2 +1,3 @@
 # BBKEasyRoot
-BBKEasyRoot
+# 永久免费，严禁倒卖！！！
+赛博施工ing.....
